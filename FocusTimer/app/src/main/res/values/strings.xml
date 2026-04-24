@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Focus Timer</string>
+    <string name="focus_mode">Focus</string>
+    <string name="short_break_mode">Short Break</string>
+    <string name="long_break_mode">Long Break</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="reset">Reset</string>
+    <string name="skip">Skip</string>
+    <string name="settings">Settings</string>
+    <string name="focus_duration">Focus Duration</string>
+    <string name="short_break_duration">Short Break</string>
+    <string name="long_break_duration">Long Break</string>
+    <string name="sessions_before_long_break">Sessions Before Long Break</string>
+    <string name="reset_sessions">Reset Session Count</string>
+</resources>
